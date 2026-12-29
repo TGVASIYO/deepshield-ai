@@ -282,23 +282,7 @@ The audio detection model and pipeline are not yet finalized.
 
 ## 🖥️ Application Screenshots
 
-<div align="center">
+<img width="713" height="883" alt="image" src="https://github.com/user-attachments/assets/565a5cec-cbd1-4b9e-a5f6-7b44d41dc259" />
+<img width="845" height="865" alt="image" src="https://github.com/user-attachments/assets/afe8f921-dcbb-42b8-a385-d869673b3af1" />
 
-<table>
-<tr>
-<td align="center" width="33%">
-<img src="docs/images/dashboard.png" width="100%" alt="Dashboard"/>
-<b>🏠 Main Dashboard</b>
-</td>
-<td align="center" width="33%">
-<img src="docs/images/image-result.png" width="100%" alt="Image Detection"/>
-<b>🖼️ Image Detection</b>
-</td>
-<td align="center" width="33%">
-<img src="docs/images/video-result.png" width="100%" alt="Video Detection"/>
-<b>🎬 Video Detection</b>
-</td>
-</tr>
-</table>
 
-</div>
