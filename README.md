@@ -1,16 +1,18 @@
 <div align="center">
 
-# 🛡️ AI Content Detection Platform
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=220&section=header&text=AI%20Content%20Detection&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=Real%20or%20Synthetic%3F%20Let%27s%20find%20out.&descAlignY=65" width="100%" alt="AI Content Detection banner"/>
 
-**Multimodal detection of AI-generated and manipulated images, videos and audio**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00C6FF&center=true&vCenter=true&width=600&lines=Detect+AI-generated+images;Spot+manipulated+videos;Catch+synthetic+audio" alt="Typing animation"/>
 
-![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
-![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+<br/>
 
-[Features](#-features) • [Architecture](#-architecture) • [Getting Started](#-getting-started) • [API](#-api-reference) • [Roadmap](#-roadmap)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Status](https://img.shields.io/badge/Status-In_Development-orange?style=for-the-badge)
+
+**[✨ Features](#-features) &nbsp;•&nbsp; [🏗 Architecture](#-architecture) &nbsp;•&nbsp; [🚀 Start](#-getting-started) &nbsp;•&nbsp; [🔌 API](#-api-reference) &nbsp;•&nbsp; [🗺 Roadmap](#-roadmap)**
 
 </div>
 
@@ -22,28 +24,50 @@ Synthetic media is getting harder to spot by eye. This platform analyses uploade
 
 ## ✨ Features
 
-| Modality | What it does | Core tools |
-|---|---|---|
-| 🖼️ **Image** | Flags AI-generated images | Smaug AI Image Detector, PyTorch |
-| 🎬 **Video** | Samples and analyses frames for manipulation | OpenCV, PyTorch |
-| 🎙️ **Audio** | Detects synthetic or cloned speech | PyTorch |
+<table>
+<tr>
+<td align="center" width="33%"><h1>🖼️</h1><h3>Image</h3>Flags AI-generated images<br/><br/><code>Smaug</code> <code>PyTorch</code></td>
+<td align="center" width="33%"><h1>🎬</h1><h3>Video</h3>Samples and analyses frames<br/><br/><code>OpenCV</code> <code>PyTorch</code></td>
+<td align="center" width="33%"><h1>🎙️</h1><h3>Audio</h3>Detects synthetic or cloned speech<br/><br/><code>PyTorch</code></td>
+</tr>
+</table>
 
-- ⚡ FastAPI backend with interactive API docs
-- 🔀 Automatic routing of each file to the right pipeline
-- 📊 Probability scores instead of a bare yes/no
+> ⚡ FastAPI backend &nbsp;|&nbsp; 🔀 Automatic media routing &nbsp;|&nbsp; 📊 Probability scores
 
 ## 🏗 Architecture
 
 ```mermaid
 flowchart LR
-    A[Upload] --> B[FastAPI]
-    B --> C{Media type}
-    C -->|Image| D[Smaug Detector]
-    C -->|Video| E[Frame sampling + analysis]
-    C -->|Audio| F[Audio model]
-    D --> G[Score + verdict]
-    E --> G
-    F --> G
+    A([📤 Upload]) --> B[⚡ FastAPI]
+    B --> C{Media type?}
+    C -->|Image| D[🖼️ Smaug Detector]
+    C -->|Video| E[🎬 Frame Analysis]
+    C -->|Audio| F[🎙️ Audio Model]
+    D & E & F --> G[📊 AI Probability]
+    G --> H([✅ Verdict])
+
+    classDef io fill:#00c6ff,stroke:#0072ff,color:#000
+    classDef core fill:#2c5364,stroke:#00c6ff,color:#fff
+    classDef model fill:#6a11cb,stroke:#b388ff,color:#fff
+    class A,H io
+    class B,C,G core
+    class D,E,F model
+```
+
+### 🔄 Request Flow
+
+```mermaid
+sequenceDiagram
+    actor U as User
+    participant API as FastAPI
+    participant P as Pipeline
+    participant M as Model
+    U->>API: Upload media
+    API->>P: Route by type
+    P->>M: Preprocessed input
+    M-->>P: Probability
+    P-->>API: Score + verdict
+    API-->>U: JSON response
 ```
 
 ## 🧠 Image Detection Model
@@ -111,7 +135,8 @@ Example response:
 }
 ```
 
-## 📁 Project Structure
+<details>
+<summary><b>📁 Project Structure (click to expand)</b></summary>
 
 ```text
 .
@@ -126,12 +151,14 @@ Example response:
 └── README.md
 ```
 
+</details>
+
 ## 🗺 Roadmap
 
-- [ ] Heatmaps highlighting manipulated regions
-- [ ] Web dashboard
-- [ ] Batch processing
-- [ ] Docker deployment
+```mermaid
+flowchart LR
+    A[🔥 Manipulation heatmaps] --> B[🖥️ Web dashboard] --> C[📦 Batch processing] --> D[🐳 Docker deployment]
+```
 
 ## ⚠️ Limitations
 
@@ -147,4 +174,10 @@ Contributions are welcome. Fork the repo, create a feature branch, and open a pu
 
 ---
 
-<div align="center">⭐ Star this repo if you find it useful!</div>
+<div align="center">
+
+### ⭐ Star this repo if you find it useful!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:2c5364,100:0f2027&height=120&section=footer" width="100%" alt=""/>
+
+</div>
