@@ -279,3 +279,26 @@ The audio detection model and pipeline are not yet finalized.
 - Python 3.10 or newer.
 - Git.
 - Internet connection for initial model download.
+
+## 🖥️ Application Screenshots
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+<img src="docs/images/dashboard.png" width="100%" alt="Dashboard"/>
+<b>🏠 Main Dashboard</b>
+</td>
+<td align="center" width="33%">
+<img src="docs/images/image-result.png" width="100%" alt="Image Detection"/>
+<b>🖼️ Image Detection</b>
+</td>
+<td align="center" width="33%">
+<img src="docs/images/video-result.png" width="100%" alt="Video Detection"/>
+<b>🎬 Video Detection</b>
+</td>
+</tr>
+</table>
+
+</div>
